@@ -1,0 +1,4 @@
+country,date,disease,cases,deaths,recovered,temperature,humidity,tweet_volume
+India,2025-10-01,Dengue,134,2,110,30.5,60,122
+India,2025-10-02,Dengue,142,1,125,29.8,65,98
+

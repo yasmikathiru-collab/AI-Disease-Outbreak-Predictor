@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+requests
+scikit-learn
+prophet          # optional: more accurate time-series (pip install prophet) 
+python-dotenv    # for storing API keys / email credentials
